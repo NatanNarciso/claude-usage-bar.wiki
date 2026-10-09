@@ -1,0 +1,12 @@
+**Claude Usage Bar**
+- [Home](Home)
+- [Installation](Installation)
+- [How it works](How-it-works)
+- [Mascot states](Mascot-States)
+- [Undocumented API](Undocumented-API)
+- [Privacy and Security](Privacy-and-Security)
+- [Troubleshooting](Troubleshooting)
+- [FAQ](FAQ)
+- [Architecture](Architecture)
+- [Build from source](Build-from-source)
+- [Roadmap](Roadmap)
